@@ -37,3 +37,29 @@ console.log(typeof myFunction);
 console.log(typeof anotherId);
 console.log(typeof outsideTemp);
 
+
+//================================================
+
+// Stck (Premitive) , Heap (Heap-Primtive) 
+
+let myYoutubename = "ritumishrakachannel"
+
+let anothername = myYoutubename
+anothername = "rituu"
+
+console.log(myYoutubename);
+console.log(anothername);
+
+let userOne = {
+    email: "user@google.com",
+    upi: "user@ybl",
+ }
+
+ let userTwo = userOne
+ userTwo.email = "ritu@gmail.com"
+
+ console.log(userOne.email)
+ console.log(userTwo.email)
+
+
+
