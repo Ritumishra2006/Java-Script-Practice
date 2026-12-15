@@ -25,3 +25,17 @@ console.log(strNum);
 console.log(typeof strNum);
 
 
+
+// ******************** OPERATIONS *******************
+
+let val = 3;
+let negVal = -val;
+console.log(negVal);
+
+console.log("1" + 2);
+console.log(1 + "2");
+console.log("1" + 2 + 3);
+console.log(1 + "2" + 3);
+console.log(1 + 3 + "2");
+
+
